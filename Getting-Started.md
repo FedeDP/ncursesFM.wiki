@@ -23,6 +23,8 @@ You can add whatever type of file you wish as bookmark from within ncursesFM. Yo
 * Extract/compress files/folders through libarchive.
 * Long file operations are performed in a different thread. You'll get a notification when the job is done.
 * You can queue as many file operations as you wish, they'll be taken into care one by one.
+* it ships a bash autocompletion script
+* it has a very nice logger
 * it is valgrind clean
 * it already uses copy_file_range syscall (introduced on linux 4.5) if linux >= 4.5 is detected
 * very lightweight (its mem usage depends upon terminal win size. On my 15" 1366x768 laptop, it only takes 2.5Mb of ram, maximized, with everything enabled.)
@@ -36,21 +38,6 @@ Device monitor will list only mountable devices, eg: dvd reader will not be list
 * It can reveice AC (dis)connection events from upower, to instantly update battery monitor.
 
 ---
-
-If built with libconfig support, it reads following variables from $HOME/.config/ncursesFM.conf or /etc/default/ncursesFM.conf...remember to set them!
-* editor -> editor used to open files, in non X environment (or when xdg-open is not available)
-* show_hidden -> whether to show hidden files by default or not. Defaults to 0.
-* starting_directory -> default starting directory.
-* use_default_starting_dir_second_tab -> whether to use "starting_directory" when opening second tab, or to open it in current directory. Defaults to 0.
-* inhibit -> whether to inhibit powermanagement functions. Defaults to 0.
-* starting_helper -> whether to show helper win after program started. Defaults to 1.
-* automount -> whether to enable devices automount. Defaults to 0.
-* loglevel -> to change program loglevel. Defaults to 0.
-* persistent_log -> to enable log persistency across program restarts. Defaults to 0.
-* bat_low_level -> to set threshold to signal user about low battery. Defaults to 15%.
-* border_chars -> to change printed borders' chars.
-* cursor_chars -> to change printed cursor's chars.
-* sysinfo_layout -> customize layout of sysinfo line (last line).
 
 NcursesFM ships an autocompletion script for cmdline options. It supports following options:
 * "--editor" /path/to/editor
