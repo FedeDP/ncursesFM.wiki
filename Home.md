@@ -5,5 +5,5 @@ Welcome to the ncursesFM wiki!
 2. [Dependencies](https://github.com/FedeDP/ncursesFM/wiki/Dependencies)
 3. [Build & run](https://github.com/FedeDP/ncursesFM/wiki/Build-&-run)
 4. [Config](https://github.com/FedeDP/ncursesFM/wiki/Config-file)
-5. [i18n]()
+5. [I18n](https://github.com/FedeDP/ncursesFM/wiki/I18n)
 6. [Devel info]()
