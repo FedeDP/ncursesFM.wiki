@@ -20,7 +20,7 @@ To remove, just move inside the folder and run:
     # make uninstall
 
 make {install/uninstall} require root privileges unless you specify a $DESTDIR variable to install/uninstall targets. Be aware that it will disable bash autocompletion script (you can still source it manually), config file support, image previewer and i18n support, unless you do as described below.    
-Makefile ships a "local" target, that will let you test every ncursesFM feature without even installing it. Just run:  
+Makefile ships a "local" target, that will let you test every ncursesFM features without even installing it. Just run:  
 
     $ make local
     $ ./ncursesFM
