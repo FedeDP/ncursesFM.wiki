@@ -4,6 +4,7 @@
 * Terminal window resize support.
 * i18n support: for now it supports en and it.
 * full unicode support.
+* libmagic mimetype support.
 * 2 tabs support. Their content is kept in sync.
 * image previewing support through w3mimgdisplay
 * per-user configs support. Copy default config file in your user $HOME/.config/ and change it here.
