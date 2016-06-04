@@ -4,7 +4,7 @@
 
 On Ubuntu install required packages:
 
-    # apt-get install libncursesw5-dev libarchive-dev pkg-config git build-essential libudev-dev bash-completion gettext
+    # apt-get install libncursesw5-dev libarchive-dev pkg-config git build-essential libudev-dev bash-completion gettext libmagic-dev
 
 Optional:
 
