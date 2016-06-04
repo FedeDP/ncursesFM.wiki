@@ -1,5 +1,7 @@
 ## Full list of features:
 
+*To clarify: to paste/move a file you'll have to select it with space, then move to another dir or change tab, and press v/x.*
+
 * Every feature you would expect by a basic FM.
 * Terminal window resize support.
 * i18n support: for now it supports en and it.
