@@ -63,3 +63,5 @@ Go ahead to other wiki pages for more info:
 * [Config](https://github.com/FedeDP/ncursesFM/wiki/Config-file)
 * [I18n](https://github.com/FedeDP/ncursesFM/wiki/I18n)
 * [Bookmarks](https://github.com/FedeDP/ncursesFM/wiki/Bookmarks)
+
+If you instead want some development info, head to [Devel](https://github.com/FedeDP/ncursesFM/wiki/Devel-info) section.
