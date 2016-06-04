@@ -3,7 +3,7 @@ I always wanted to get into system level programming, and this was absolutely on
 Moreover, i felt like a really user-friendly, easy to use CLI FM was missing (i mean, something that is as easy as a graphical FM). But this is just my own opinion.  
 And i wanted to build a fast and lightweight FM, using latest APIs. You can see that ncursesFM uses sd-bus api, that has been made public circa 1 year ago. Moreover, it already uses copy_file_range syscall (https://lwn.net/Articles/659523/), added in linux 4.5, if a recent enough kernel version is found.  
 
-## Why ncurses? Why not full graphical?
+## Why ncurses? Why not fully graphical?
 First of all, i already used ncurses so i feel pretty comfortable using it.  
 Using ncurses allowed me to build a very lightweight and simple project, with very few deps.  
 Finally, this way ncursesFM can be used through remote (eg ssh).
