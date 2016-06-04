@@ -16,7 +16,7 @@ Moreover, i wanted my FM to gracefully manage external signals (SIGINT/SIGTERM),
 Using ppoll allowed me to only run one thread. This leaded to a cleaner and simple code, with no locking/sync issues, no mutexes, fewer resource usage.  
 Obviously i use some worker threads to avoid locking UI, but until a long job (pasting a file, installing a package) is required, or after it is finished, only one thread will be running (ie, the main thread).  
 
-Finally, i tried to follow standards. I therefore made use of libudev, libsystemd, libarchive (all widely used libraries), i added inotify and xdg user dirs support (for bookmarks), i used nftw functions, etc etc.  
+Finally, i tried to follow standards. I therefore made use of libudev, libsystemd, libarchive (all widely used libraries), i added inotify and xdg user dirs support (for bookmarks), i used nftw functions, libmagic to retrieve mimetypes whenever possibile, etc etc.  
 
 I'd like to add more comments/doc to the code, as i really struggled finding proper code examples and doc for some libraries. So i hope ncursesFM code can help other devs to understand how these libraries work, with proper examples and explanations.  
 This is, and will be, one of the main aim of this project.
