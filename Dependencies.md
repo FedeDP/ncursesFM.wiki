@@ -7,6 +7,7 @@
 * libudev    -> needed for devices/iso mount, and batteries polling
 * git        -> to clone repo
 * gettext    -> i18n support
+* libmagic   -> files mimetype
 
 ## Optional compile time dependencies
 * libcups   -> print support.
@@ -24,7 +25,7 @@
 ## Runtime dependencies
 
 **required:**
-* ncurses, libarchive, glibc, libudev plus every optional build dep if compiled with its support.
+* ncurses, libarchive, glibc, libudev, libmagic plus every optional build dep if compiled with its support.
 
 **optional:**
 * if compiled with libx11 support: xdg-utils.
