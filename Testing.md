@@ -9,11 +9,11 @@ You can get one following these easy steps:
 * clone the repo
 * cd ncursesFM
 * make debug
-* gdb ./ncursesFM
+* gdb ./ncursesFM  
 Then in gdb shell:  
-* run
-After it crashed issue a:
-* bt
+* run  
+After it crashed issue a:    
+* bt  
 And send me its output.
 
 ## Feature requests
