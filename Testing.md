@@ -1,6 +1,5 @@
 ## Known bugs
 * installing packages segfaults if package is for the wrong arch, and packagekit daemon segfaults too: https://github.com/hughsie/PackageKit/issues/87.
-* scrolling images while previewing them leads to a weird crash (indeed program leave, as if user exited it)
 
 ## Bug reports
 If you're experiencing a crash (a segfault), there is one thing i'll always need: a proper backtrace.  
