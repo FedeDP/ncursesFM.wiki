@@ -25,10 +25,4 @@ Makefile ships a "local" target, that will let you test every ncursesFM features
     $ make local
     $ ./ncursesFM
 
-And you can enjoy (i hope) ncursesFM.
-
-Moreover, makefile ships a "debug" target too. If you encounter any issue while testing, please run a  
-
-    $ make debug
-
-then send me a proper gdb's bt.
+And you can enjoy (i hope) ncursesFM :)
