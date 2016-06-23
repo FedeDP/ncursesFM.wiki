@@ -30,4 +30,3 @@
 **optional:**
 * if compiled with libx11 support: xdg-utils.
 * if compiled with sd-bus support: a message bus (dbus/kdbus) plus logind (for inhibition support), udisks2 (for mount support), packagekit (for packages installation support) and upower (to get AC (dis)connection events).
-* w3m to display image in terminal window because ncursesFM internally uses w3mimgdisplay.
