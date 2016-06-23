@@ -8,5 +8,4 @@ Welcome to the ncursesFM wiki!
 5. [Config](https://github.com/FedeDP/ncursesFM/wiki/Config-file)
 6. [I18n](https://github.com/FedeDP/ncursesFM/wiki/I18n)
 7. [Bookmarks](https://github.com/FedeDP/ncursesFM/wiki/Bookmarks)
-8. [Image previewer](https://github.com/FedeDP/ncursesFM/wiki/Image-previewer)
-9. [Devel info](https://github.com/FedeDP/ncursesFM/wiki/Devel-info)
+8. [Devel info](https://github.com/FedeDP/ncursesFM/wiki/Devel-info)
