@@ -8,7 +8,6 @@
 * full unicode support.
 * libmagic mimetype support.
 * 2 tabs support. Their content is kept in sync.
-* image previewing support through w3mimgdisplay
 * per-user configs support. Copy default config file in your user $HOME/.config/ and change it here.
 * Basic mouse support: left click to manage current file and right click to select it. Only supported on ncurses >= 6: mouse wheel to scroll up and down.
 * Simple sysinfo monitor that will refresh every 30s: clock, battery and some system info.
@@ -17,13 +16,13 @@ If you've got Upower installed, AC (dis)connection will refresh battery status i
 * '.' to change files/dirs sorting mode: alphabetically (default), by size, by last modified or by type.
 * If executed on a X screen, and xdg-open is found, ncursesFM will open files with xdg-open.
 Otherwise, it will use $editor (config file defined) var. It fallbacks to environment $EDITOR if none is set.
-* Stats support (permissions and sizes).
+* Stats support (permissions and sizes). For devices, it will show free/total size and mount flags, if mounted, otherwise only total size.
 * Inotify monitor to check for fs events in current directories (eg: file removed). This way, if you create/remove/modify a file from another fm/command line, your changes will still show up in ncursesFM.
 * Bookmarks support: it will load bookmarks from $HOME/.config/user-dirs.dirs and $HOME/.config/ncursesFM-bookmarks.
 You can add whatever type of file you wish as bookmark from within ncursesFM. You can remove bookmarks too.
 * Search support: it will search your string in current directory tree. It can search your string inside archives too.
 * Basic print support through libcups.
-* Extract/compress files/folders through libarchive.
+* Extract/compress files/folders through libarchive. It can extract pwd-protected archives too if libarchive >= 3.2.0
 * Long file operations are performed in a different thread. You'll get a notification when the job is done.
 * You can queue as many file operations as you wish, they'll be taken into care one by one.
 * it ships a bash autocompletion script
@@ -49,8 +48,9 @@ NcursesFM ships an autocompletion script for cmdline options. It supports follow
 * "--inhibit" {0,1} to disable(enable) powermanagement inhibition.
 * "--automount" {0,1} to disable(enable) automount of connected devices.
 * "--loglevel" {0,1,2,3} to change program loglevel.
-* "--persistent_log" {0,1} -> to disable(enable) log persistency across program restarts.
-* "--low_level" {$level} -> threshold to signal user about low battery.
+* "--persistent_log" {0,1} to disable(enable) log persistency across program restarts.
+* "--low_level" {$level} to change threshold to signal user about low battery.
+* "--safe" {0,1,2} to change safety level. (check ncursesFM.conf to better understand). 
 
 Log file is located at "$HOME/.ncursesfm.log". It is overwritten each time ncursesFM starts (unless persistent_log option is != 0). Log levels:
 * 0 : log errors only.
