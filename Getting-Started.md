@@ -57,14 +57,3 @@ Log file is located at "$HOME/.ncursesfm.log". It is overwritten each time ncurs
 * 1 : log warnings and errors.
 * 2 : log info messages, warnings and errors.
 * 3 : log disabled.
-
-## What's more?
-Go ahead to other wiki pages for more info:
-
-* [Dependencies](https://github.com/FedeDP/ncursesFM/wiki/Dependencies)
-* [Build & run](https://github.com/FedeDP/ncursesFM/wiki/Build-&-run)
-* [Config](https://github.com/FedeDP/ncursesFM/wiki/Config-file)
-* [I18n](https://github.com/FedeDP/ncursesFM/wiki/I18n)
-* [Bookmarks](https://github.com/FedeDP/ncursesFM/wiki/Bookmarks)
-
-If you instead want some development info, head to [Devel](https://github.com/FedeDP/ncursesFM/wiki/Devel-info) section.
