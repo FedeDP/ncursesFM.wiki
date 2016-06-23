@@ -17,3 +17,4 @@ Per-user config file is placed at *$HOME/.config/ncursesFM.com*.
 * border_chars -> to change printed borders' chars. Defaults to "||--++++"
 * cursor_chars -> to change printed cursor's chars. Defaults to "->"
 * sysinfo_layout -> customize layout of sysinfo line (last line). Defaults to "CPB" (Clock, Process monitor, Battery monitor)
+* safe -> to change ncursesFM safety level (ie: how many questions ncursesFM should do before acting)
