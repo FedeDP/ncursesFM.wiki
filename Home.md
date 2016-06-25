@@ -7,5 +7,6 @@ Welcome to the ncursesFM wiki!
 4. [Testing](https://github.com/FedeDP/ncursesFM/wiki/Testing)
 5. [Config](https://github.com/FedeDP/ncursesFM/wiki/Config-file)
 6. [I18n](https://github.com/FedeDP/ncursesFM/wiki/I18n)
-7. [Bookmarks](https://github.com/FedeDP/ncursesFM/wiki/Bookmarks)
-8. [Devel info](https://github.com/FedeDP/ncursesFM/wiki/Devel-info)
+7. [Modalities](https://github.com/FedeDP/ncursesFM/wiki/Modalities)
+8. [Bookmarks](https://github.com/FedeDP/ncursesFM/wiki/Bookmarks)
+9. [Devel info](https://github.com/FedeDP/ncursesFM/wiki/Devel-info)
