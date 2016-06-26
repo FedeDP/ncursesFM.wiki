@@ -9,11 +9,11 @@ Using ncurses allowed me to build a very lightweight and simple project, with ve
 Finally, this way ncursesFM can be used through remote (eg ssh).
 
 ## Technical details
-I wanted to use as few fork calls as possible. You only see 3 of them, i did everything else in code.  
-I use vfork only to call xdg-open, $EDITOR to open files, and image previewer script.  
+I wanted to use as few fork calls as possible. You only see 2 of them, i did everything else in code.  
+I use vfork only to call xdg-open and $EDITOR to open files.  
 
-Moreover, i wanted my FM to gracefully manage external signals (SIGINT/SIGTERM), so i used ppoll (http://linux.die.net/man/2/ppoll).  
-Using ppoll allowed me to only run one thread. This leaded to a cleaner and simple code, with no locking/sync issues, no mutexes, fewer resource usage.  
+Moreover, i wanted my FM to gracefully manage external signals (SIGINT/SIGTERM), so i used a poll (http://linux.die.net/man/2/poll) together with a signalfd (http://man7.org/linux/man-pages/man2/signalfd.2.html).   
+Using poll allowed me to only run one thread. This leaded to a cleaner and simple code, with no locking/sync issues, no mutexes, fewer resource usage.  
 Obviously i use some worker threads to avoid locking UI, but that is started only when a long job (pasting a file, installing a package) is requested; normally only one thread will be running (ie, the main thread).  
 
 Finally, i tried to follow standards. I therefore made use of libudev, libsystemd, libarchive (all widely used libraries), i added inotify and xdg user dirs support (for bookmarks), i used nftw functions, libmagic to retrieve mimetypes whenever possibile, etc etc.  
