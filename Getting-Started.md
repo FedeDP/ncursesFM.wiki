@@ -10,6 +10,7 @@
 * 2 tabs support. Their content is kept in sync.
 * per-user configs support. Copy default config file in your user $HOME/.config/ and change it here.
 * Basic mouse support: left click to manage current file and right click to select it. Only supported on ncurses >= 6: mouse wheel to scroll up and down.
+* Pressing space on '..' will select/deselect all files in current folder.
 * Simple sysinfo monitor that will refresh every 30s: clock, battery and some system info.
 If you've got Upower installed, AC (dis)connection will refresh battery status instantly, instead of waiting up to 30s until next refresh.
 * Fast browse mode: enable it with ','. It lets you jump between files by just typing their names.
