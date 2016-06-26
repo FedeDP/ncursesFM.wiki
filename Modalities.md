@@ -1,4 +1,4 @@
-NcursesFM does its job through the help if *modalities*.  
+NcursesFM does its job through the help of *modalities*.  
 By pressing certain buttons, user (if in normal mode) will switch modality.  
 Each modality has its own set of keybinding. I made helper win context aware, ie: it will only show useful keys for the current active tab modality.
 
