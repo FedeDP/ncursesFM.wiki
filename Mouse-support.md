@@ -1,4 +1,5 @@
 NcursesFM has basic mouse support.  
+
 In *normal/fast browse* modes you can:  
 * left click to change folder / manage current file (like pressing "enter")
 * right click to go up a folder (like pressing "backspace")
