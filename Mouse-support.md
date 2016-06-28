@@ -1,6 +1,6 @@
 NcursesFM has basic mouse support.  
 
-**Mouse wheel needs ncurses >= 6.0**  
+**Mouse wheel requires ncurses >= 6.0**  
 
 In *normal/fast browse* modes you can:  
 * left click to change folder / manage current file (like pressing "enter")
