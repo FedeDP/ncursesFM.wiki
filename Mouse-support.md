@@ -7,6 +7,7 @@ In *normal/fast browse* modes you can:
 * right click to go up a folder (like pressing "backspace")
 * middle click to select a file (like pressing "space")
 * mouse wheel to move cursor up and down
+
 In other modes:  
 * left click to send an "enter"
 * mouse wheel to move cursor up and down
