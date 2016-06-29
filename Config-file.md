@@ -1,6 +1,6 @@
-**NcursesFM supports both global config, and per-user config file.**  
+**NcursesFM supports both global and per-user config file.**  
 Global config file is placed at */etc/default/ncursesFM.conf*.  
-Per-user config file is placed at *$HOME/.config/ncursesFM.com*.
+Per-user config file is placed at *$HOME/.config/ncursesFM.conf*.
 
 ## Config variables:
 
