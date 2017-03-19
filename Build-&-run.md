@@ -8,7 +8,7 @@ On Ubuntu install required packages:
 
 Optional:
 
-    # apt-get install libcups2-dev libconfig-dev libx11-dev libsystemd-dev
+    # apt-get install libcups2-dev libconfig-dev libnotify-dev libsystemd-dev
 
 Clone the repo and move inside new dir, then:
 
