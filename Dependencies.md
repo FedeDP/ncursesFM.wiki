@@ -12,12 +12,12 @@
 ## Optional compile time dependencies
 * libcups   -> print support.
 * libconfig -> config file parsing.
-* libx11    -> check whether ncursesFM is started in a X environment or not, and xdg-open support.
+* libnotify    -> desktop notifications support.
 * sd-bus (systemd >= 221)    -> needed for powermanagement inhibition functions, devices/iso mount and packages installation.
 
 **Build options (to be passed to make)**
 * CC={gcc/clang} to choose the compiler. By default, env CC will be used.
-* DISABLE_LIBX11=1 to disable libx11 support.
+* DISABLE_LIBNOTIFY=1 to disable libnotify support.
 * DISABLE_LIBCONFIG=1 to disable libconfig support.
 * DISABLE_LIBSYSTEMD=1 to disable libsystemd (sd-bus) support.
 * DISABLE_LIBCUPS=1 to disable libcups support.
@@ -28,5 +28,5 @@
 * ncurses, libarchive, glibc, libudev, libmagic plus every optional build dep if compiled with its support.
 
 **optional:**
-* if compiled with libx11 support: xdg-utils.
+* xdg-utils to open files with correct program from within a desktop session.
 * if compiled with sd-bus support: a message bus (dbus/kdbus) plus logind (for inhibition support), udisks2 (for mount support), packagekit (for packages installation support) and upower (to get AC (dis)connection events).
