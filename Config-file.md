@@ -17,5 +17,5 @@ Per-user config file is placed at *$XDG_CONFIG_HOME/ncursesFM.conf* (fallbacks t
 * border_chars -> to change printed borders' chars. Defaults to "||--++++"
 * cursor_chars -> to change printed cursor's chars. Defaults to "->"
 * sysinfo_layout -> customize layout of sysinfo line (last line). Defaults to "CPB" (Clock, Process monitor, Battery monitor)
-* safe -> to change ncursesFM safety level (ie: how many questions ncursesFM should do before acting). Defaults to 2, ie: full safe.)
+* safe -> to change ncursesFM safety level (ie: how many questions ncursesFM should do before acting). Defaults to 2, ie: full safe.
 * silent -> whether to avoid desktop notifications. Defaults to 0.
