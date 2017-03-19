@@ -54,6 +54,7 @@ NcursesFM ships an autocompletion script for cmdline options. It supports follow
 * "--persistent_log" {0,1} to disable(enable) log persistency across program restarts.
 * "--low_level" {$level} to change threshold to signal user about low battery.
 * "--safe" {0,1,2} to change safety level. (check ncursesFM.conf to better understand). 
+* "--silent" {0,1} to avoid desktop notifications.
 
 Log file is located at "$HOME/.ncursesfm.log". It is overwritten each time ncursesFM starts (unless persistent_log option is != 0). Log levels:
 * 0 : log errors only.
