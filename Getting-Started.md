@@ -4,6 +4,7 @@
 
 * Every feature you would expect by a basic FM
 * Terminal window resize support
+* Desktop notifications support
 * i18n support: for now it supports en, it, de, es_AR. Big thanks to [translators](https://github.com/FedeDP/ncursesFM/wiki/I18n#translators)
 * full unicode support
 * libmagic mimetype support
