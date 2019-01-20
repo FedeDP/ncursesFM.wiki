@@ -8,24 +8,21 @@
 * git        -> to clone repo
 * gettext    -> i18n support
 * libmagic   -> files mimetype
+* libconfig  -> config file parsing.
+* libsystemd (systemd >= 221/elogind) -> needed for powermanagement inhibition functions, devices/iso mount and packages installation.
 
 ## Optional compile time dependencies
 * libcups   -> print support.
-* libconfig -> config file parsing.
-* libnotify    -> desktop notifications support.
-* sd-bus (systemd >= 221)    -> needed for powermanagement inhibition functions, devices/iso mount and packages installation.
+* libnotify -> desktop notifications support.
 
-**Build options (to be passed to make)**
-* CC={gcc/clang} to choose the compiler. By default, env CC will be used.
-* DISABLE_LIBNOTIFY=1 to disable libnotify support.
-* DISABLE_LIBCONFIG=1 to disable libconfig support.
-* DISABLE_LIBSYSTEMD=1 to disable libsystemd (sd-bus) support.
-* DISABLE_LIBCUPS=1 to disable libcups support.
+**Build options (to be passed to cmake)**
+* ENABLE_LIBNOTIFY=1 to disable libnotify support.
+* ENABLE_LIBCUPS=1 to disable libcups support.
 
 ## Runtime dependencies
 
 **required:**
-* ncurses, libarchive, glibc, libudev, libmagic plus every optional build dep if compiled with its support.
+* ncurses, libarchive, glibc, libudev, libmagic, libsystemd, libconfig plus every optional build dep if compiled with its support.
 
 **optional:**
 * xdg-utils to open files with correct program from within a desktop session.
