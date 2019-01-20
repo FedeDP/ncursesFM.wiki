@@ -16,8 +16,8 @@
 * libnotify -> desktop notifications support.
 
 **Build options (to be passed to cmake)**
-* ENABLE_LIBNOTIFY=1 to disable libnotify support.
-* ENABLE_LIBCUPS=1 to disable libcups support.
+* ENABLE_NOTIFY=1 to disable libnotify support.
+* ENABLE_CUPS=1 to disable libcups support.
 
 ## Runtime dependencies
 
